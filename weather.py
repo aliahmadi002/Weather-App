@@ -1,6 +1,6 @@
 import requests
 import tkinter as tk
-API_KEY = "29c1d3bffac93ba310c365dd215b3f6e"
+API_KEY = ""
 
 window = tk.Tk()
 window.title('weather app')
