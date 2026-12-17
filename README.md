@@ -1,28 +1,40 @@
 # Weather App
 
-A simple and modern desktop application built with python and Tkinter that fetches real-time weather data for any city using the OpenWeatherMap API
+A simple desktop weather app made with Python and Tkinter. It uses the OpenWeatherMap API to look up current weather by city.
 
 ## Features
-- Search for real-time weather by city name.
-- Display temperature, weather condition, and humidity.
-- User friendly Graphical Interface (GUI) using Tkinter.
-- Handles invalid city names and API errors gracefully.
 
-## Technologies Used
+- Search for a city by name.
+- Show temperature, weather description, and humidity.
+- Display a message when a city is not found or the API key is invalid.
+
+## Requirements
+
 - Python 3
-- Tkinter (GUI)
-- Requests (API calls)
-- OpenWeatherMap API (JSON)
+- Tkinter
+- `requests`
+- An API key from [OpenWeatherMap](https://openweathermap.org/api)
 
-## How to Run
-1. clone this reposetory:
-   `git clone https://github.com/aliahmadi002/Weather-App.git`
-2. Navigate to the folder:
-   `cd Weather-App`
-3. Install the required library:
-`pip install requests`
-4. Run the app:
-   `python Weather.py`
+Install the Python dependency:
+
+```bash
+pip install requests
+```
+
+## Setup
+
+Add your OpenWeatherMap API key to the `API_KEY` variable near the top of `weather.py`.
+
+## Run
+
+```bash
+git clone https://github.com/aliahmadi002/Weather-App.git
+cd Weather-App
+python weather.py
+```
+
+Enter a city name in the app and select **Search**.
 
 ## Author
-- [ali ahmadi](https://github.com/aliahmadi002)
+
+[aliahmadi002](https://github.com/aliahmadi002)
